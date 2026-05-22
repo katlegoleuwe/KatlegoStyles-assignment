@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | KatlegoStyles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Poppins',sans-serif;background:#fff;color:#111;line-height:1.6;}
+.header{width:100%;background:#000;position:sticky;top:0;z-index:1000;}
+.navbar{width:90%;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:20px 0;}
+.logo{font-size:28px;font-weight:700;color:#fff;}
+.nav-links{display:flex;list-style:none;gap:30px;}
+.nav-links a{text-decoration:none;color:#fff;font-size:15px;}
+.nav-links a:hover,.nav-links a.active{color:#C9A227;}
+.cart-btn{background:#C9A227;color:#fff;text-decoration:none;padding:10px 22px;border-radius:5px;font-size:15px;font-weight:500;}
+.cart-btn:hover{background:#a8841f;}
+.login-wrap{min-height:80vh;display:flex;align-items:center;justify-content:center;padding:60px 20px;background:#f7f7f7;}
+.login-card{background:#fff;padding:40px;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.08);width:100%;max-width:420px;}
+.login-card h1{font-size:28px;margin-bottom:8px;}
+.login-card p.sub{color:#666;margin-bottom:25px;font-size:14px;}
+.login-card label{display:block;font-size:14px;margin:12px 0 6px;font-weight:500;}
+.login-card input{width:100%;padding:12px 14px;border:1px solid #ddd;border-radius:6px;font-family:inherit;font-size:15px;}
+.login-card input:focus{outline:none;border-color:#C9A227;}
+.login-btn{width:100%;margin-top:20px;background:#C9A227;color:#fff;border:none;padding:13px;border-radius:6px;font-size:16px;font-weight:600;cursor:pointer;transition:background .3s;}
+.login-btn:hover{background:#a8841f;}
+.login-card .alt{text-align:center;margin-top:18px;font-size:14px;color:#555;}
+.login-card .alt a{color:#C9A227;text-decoration:none;font-weight:500;}
+.footer{background:#000;color:#fff;text-align:center;padding:30px 20px;font-size:14px;}
+.footer a{color:#C9A227;margin:0 10px;text-decoration:none;}
+</style>
+</head>
+<body>
+<header class="header">
+  <nav class="navbar">
+    <div class="logo">KatlegoStyles</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html" class="active">Login</a></li>
+    </ul>
+    <a href="cart.html" class="cart-btn">Cart</a>
+  </nav>
+</header>
+
+<section class="login-wrap">
+  <form class="login-card" onsubmit="event.preventDefault(); alert('Welcome back to KatlegoStyles!'); window.location.href='index.html';">
+    <h1>Welcome Back</h1>
+    <p class="sub">Login to your KatlegoStyles account</p>
+    <label for="email">Email</label>
+    <input id="email" type="email" placeholder="you@example.com" required>
+    <label for="password">Password</label>
+    <input id="password" type="password" placeholder="Enter your password" required>
+    <button type="submit" class="login-btn">Login</button>
+    <p class="alt">Don't have an account? <a href="#">Sign up</a></p>
+  </form>
+</section>
+
+<footer class="footer">
+  <p>&copy; 2025 KatlegoStyles. All rights reserved.</p>
+  <div style="margin-top:10px;">
+    <a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a>
+  </div>
+</footer>
+</body>
+</html>

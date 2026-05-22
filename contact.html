@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | KatlegoStyles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Poppins',sans-serif;background:#fff;color:#111;line-height:1.6;}
+.header{width:100%;background:#000;position:sticky;top:0;z-index:1000;}
+.navbar{width:90%;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:20px 0;}
+.logo{font-size:28px;font-weight:700;color:#fff;}
+.nav-links{display:flex;list-style:none;gap:30px;}
+.nav-links a{text-decoration:none;color:#fff;font-size:15px;}
+.nav-links a:hover,.nav-links a.active{color:#C9A227;}
+.cart-btn{background:#C9A227;color:#fff;text-decoration:none;padding:10px 22px;border-radius:5px;font-size:15px;font-weight:500;}
+.page-banner{background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1523398002811-999ca8dec234?q=80&w=1400&auto=format&fit=crop');background-size:cover;background-position:center;padding:100px 20px;text-align:center;color:#fff;}
+.page-banner h1{font-size:52px;font-weight:700;margin-bottom:12px;}
+.contact-section{max-width:700px;margin:60px auto;padding:0 20px;}
+.contact-section label{display:block;margin:14px 0 6px;font-weight:500;}
+.contact-section input,.contact-section textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:6px;font-family:inherit;font-size:15px;}
+.contact-section button{margin-top:20px;background:#C9A227;color:#fff;border:none;padding:13px 30px;border-radius:6px;font-size:16px;font-weight:600;cursor:pointer;}
+.contact-section button:hover{background:#a8841f;}
+.footer{background:#000;color:#fff;text-align:center;padding:30px 20px;font-size:14px;}
+.footer a{color:#C9A227;margin:0 10px;text-decoration:none;}
+</style>
+</head>
+<body>
+<header class="header">
+  <nav class="navbar">
+    <div class="logo">KatlegoStyles</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+    <a href="cart.html" class="cart-btn">Cart</a>
+  </nav>
+</header>
+<section class="page-banner"><h1>Contact Us</h1><p>We'd love to hear from you</p></section>
+<section class="contact-section">
+  <form onsubmit="event.preventDefault(); alert('Thanks! We will get back to you soon.'); this.reset();">
+    <label>Name</label><input required>
+    <label>Email</label><input type="email" required>
+    <label>Message</label><textarea rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+<footer class="footer">
+  <p>&copy; 2025 KatlegoStyles. All rights reserved.</p>
+  <div style="margin-top:10px;"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+</footer>
+</body>
+</html>
